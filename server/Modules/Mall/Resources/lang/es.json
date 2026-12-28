@@ -1,0 +1,12 @@
+{
+    "Store Types": "Tipos de tienda",
+    "store_types_help": "Ordena las pestañas de la tienda con las flechas y desactiva un tipo para dejar de venderlo: desaparece de la tienda y de la mochila, y lo que los usuarios ya tienen se queda.",
+    "Products": "Productos",
+    "store_types_up": "Subir",
+    "store_types_down": "Bajar",
+    "Event prize products": "Productos de premios de eventos",
+    "Special ID": "ID especial",
+    "No special IDs available": "No hay ID especiales disponibles",
+    "Special IDs on sale will appear here.": "Los ID especiales en venta aparecerán aquí.",
+    "This ID is taken right now": "Este ID está ocupado ahora mismo"
+}

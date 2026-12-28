@@ -1,0 +1,12 @@
+{
+    "Store Types": "Winkeltypen",
+    "store_types_help": "Rangschik de winkeltabs met de pijlen en zet een type uit om het niet meer te verkopen: het verdwijnt uit de winkel en de tas, en wat gebruikers al bezitten blijft.",
+    "Products": "Producten",
+    "store_types_up": "Omhoog",
+    "store_types_down": "Omlaag",
+    "Event prize products": "Evenementprijsproducten",
+    "Special ID": "Speciale ID",
+    "No special IDs available": "Geen speciale ID's beschikbaar",
+    "Special IDs on sale will appear here.": "Speciale ID's die te koop zijn verschijnen hier.",
+    "This ID is taken right now": "Deze ID is op dit moment bezet"
+}

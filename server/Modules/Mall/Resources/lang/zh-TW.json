@@ -1,0 +1,12 @@
+{
+    "Store Types": "商店類型",
+    "store_types_help": "用箭頭調整商店標籤的順序，關閉某個類型即可停止銷售：它會從商店和背包中消失，使用者已擁有的保持不變。",
+    "Products": "商品",
+    "store_types_up": "上移",
+    "store_types_down": "下移",
+    "Event prize products": "活動獎品商品",
+    "Special ID": "靚號",
+    "No special IDs available": "暫無可用靚號",
+    "Special IDs on sale will appear here.": "在售靚號將顯示在這裡。",
+    "This ID is taken right now": "該靚號目前已被佔用"
+}

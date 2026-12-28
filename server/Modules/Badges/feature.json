@@ -1,0 +1,63 @@
+{
+    "contract": "2.1",
+    "slug": "lencana",
+    "kind": "feature",
+    "version": "1.0.0",
+    "name": {
+        "key": "badges::feature.name"
+    },
+    "description": {
+        "key": "badges::feature.description"
+    },
+    "app_switch": "lencana",
+    "requires": [
+        "base:users@1"
+    ],
+    "namespace": "Modules\\Badges",
+    "slots": {
+        "data": {
+            "tables": [
+                "badges",
+                "badge_users"
+            ]
+        },
+        "panel_screens": [
+            {
+                "id": "admin-badges",
+                "path": "badges",
+                "scope": "global",
+                "controller": "Modules\\Badges\\Http\\Controllers\\Admin\\BadgeController",
+                "models": [
+                    "Modules\\Badges\\Entities\\Badge"
+                ]
+            },
+            {
+                "id": "admin-badge-users",
+                "path": "badge-users",
+                "scope": "global",
+                "controller": "Modules\\Badges\\Http\\Controllers\\Admin\\BadgeUserController",
+                "models": [
+                    "Modules\\Badges\\Entities\\BadgeUser"
+                ]
+            }
+        ],
+        "panel_menu": [
+            {
+                "title": "Badges",
+                "icon": "fa-certificate",
+                "children": [
+                    {
+                        "title": "Badges",
+                        "uri": "badges",
+                        "permission": "browse-badges"
+                    },
+                    {
+                        "title": "Badges given",
+                        "uri": "badge-users",
+                        "permission": "browse-badge-users"
+                    }
+                ]
+            }
+        ]
+    }
+}

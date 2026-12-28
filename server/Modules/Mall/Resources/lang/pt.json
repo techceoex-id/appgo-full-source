@@ -1,0 +1,12 @@
+{
+    "Store Types": "Tipos de loja",
+    "store_types_help": "Ordene os separadores da loja com as setas e desative um tipo para deixar de o vender: desaparece da loja e da mochila, e o que os utilizadores já têm mantém-se.",
+    "Products": "Produtos",
+    "store_types_up": "Subir",
+    "store_types_down": "Descer",
+    "Event prize products": "Produtos de prémios de eventos",
+    "Special ID": "ID especial",
+    "No special IDs available": "Nenhum ID especial disponível",
+    "Special IDs on sale will appear here.": "Os ID especiais à venda aparecerão aqui.",
+    "This ID is taken right now": "Este ID está ocupado neste momento"
+}
